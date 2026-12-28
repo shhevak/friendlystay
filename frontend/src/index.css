@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-earth-terracotta: #C86D51;
+    --color-earth-clay: #B85D43;
+    --color-earth-sage: #4B6652;
+    --color-earth-olive: #394F40;
+    --color-earth-sand: #D4A373;
+    --color-earth-sand-light: #F3ECE1;
+    --color-earth-bg: #F8F6F0;
+    --color-earth-card: #FFFFFF;
+    --color-earth-border: #E8E2D7;
+    --color-earth-text: #2C2723;
+    --color-earth-muted: #6E665F;
+  }
+
+  body {
+    background-color: #F8F6F0;
+    color: #2C2723;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'DM Serif Display', Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Custom Earthy Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F3ECE1;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4B8A5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A89A84;
+}
